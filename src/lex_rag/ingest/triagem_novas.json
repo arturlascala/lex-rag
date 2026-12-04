@@ -1,8 +1,8 @@
 {
  "lei": {
-  "varrido_ate": 15526,
+  "varrido_ate": 15566,
   "ano": 2026,
-  "em": "2026-10-19"
+  "em": "2026-12-04"
  },
  "normas": [
   {
@@ -424,6 +424,258 @@
    "ementa": "Altera a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 10.823, de 19 de dezembro de 2003, e a Lei Complementar nº 137, de 26 de agosto de 2010, para aperfeiçoar o marco legal do seguro rural.",
    "categoria": "mae_ausente",
    "motivo": "altera norma fora do corpus: Lei 10.823"
+  },
+  {
+   "numero": "15529",
+   "data": "2026-11-12",
+   "ementa": "Abre ao Orçamento da Seguridade Social da União, em favor dos Ministérios da Previdência Social e do Desenvolvimento e Assistência Social, Família e Combate à Fome, crédito suplementar no valor de R$ 149.440.254.385,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15530",
+   "data": "2026-11-18",
+   "ementa": "Altera o Anexo V à Lei nº 15.346, de 14 de janeiro de 2026, que estima a receita e fixa a despesa da União para o exercício financeiro de 2026.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 15.346"
+  },
+  {
+   "numero": "15531",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Ciência, Tecnologia e Inovação, crédito suplementar no valor de R$ 13.186.131,00, para reforço de dotação constante da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15532",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Fazenda, crédito suplementar no valor de R$ 34.000.000,00, para reforço de dotação constante da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15533",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Justiça e Segurança Pública e de Minas e Energia, e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 543.681.108,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15534",
+   "data": "2026-11-18",
+   "ementa": "Altera a Lei nº 15.321, de 31 de dezembro de 2025, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2026.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 15.321"
+  },
+  {
+   "numero": "15535",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Educação, do Desenvolvimento, Indústria, Comércio e Serviços, da Justiça e Segurança Pública, e do Planejamento e Orçamento, crédito especial no valor de R$ 11.528.608,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15536",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor da Justiça Federal, da Justiça do Trabalho, e do Ministério Público da União, crédito suplementar no valor de R$ 56.250.092,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15537",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Justiça e Segurança Pública, das Comunicações, da Cultura e da Integração e do Desenvolvimento Regional, e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 168.145.850,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15538",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor de Encargos Financeiros da União, crédito suplementar no valor de R$ 488.112.855,00, para reforço de dotação constante da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15539",
+   "data": "2026-11-18",
+   "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios de Minas e Energia, da Saúde, da Integração e do Desenvolvimento Regional, e de Portos e Aeroportos, crédito suplementar no valor de R$ 24.431.895,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15540",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento da Seguridade Social da União, em favor do Ministério da Educação, crédito especial no valor de R$ 45.369,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15541",
+   "data": "2026-11-18",
+   "ementa": "Altera o art. 4º da Lei nº 15.346, de 14 de janeiro de 2026, que estima a receita e fixa a despesa da União para o exercício financeiro de 2026.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 15.346"
+  },
+  {
+   "numero": "15542",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Educação, da Justiça e Segurança Pública e dos Transportes, crédito especial no valor de R$ 130.041.737,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15543",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Justiça e Segurança Pública, da Cultura, da Integração e do Desenvolvimento Regional e dos Direitos Humanos e da Cidadania, e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 520.535.876,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15544",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento de Investimento da União, em favor do Serviço Federal de Processamento de Dados, crédito suplementar no valor de R$ 34.941.713,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15545",
+   "data": "2026-11-18",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor do Tribunal de Contas da União, das Justiças Federal, Eleitoral e do Trabalho, da Defensoria Pública da União, e do Ministério Público da União, crédito especial no valor de R$ 114.969.959,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15546",
+   "data": "2026-11-19",
+   "ementa": "Abre ao Orçamento da Seguridade Social da União, em favor do Ministério da Saúde, crédito especial no valor de R$ 3.000.000,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15547",
+   "data": "2026-11-19",
+   "ementa": "Abre ao Orçamento de Investimento da União, em favor da Eletronuclear S.A., crédito suplementar no valor de R$ 290.058.339,00, para reforço de dotação orçamentária constante da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15548",
+   "data": "2026-11-19",
+   "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor das Justiças Federal e do Trabalho, da Presidência da República e dos Ministérios da Saúde e do Meio Ambiente e Mudança do Clima, crédito especial no valor de R$ 4.856.104,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15549",
+   "data": "2026-11-19",
+   "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Educação, da Justiça e Segurança Pública e da Saúde, crédito especial no valor de R$ 115.000.000,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15550",
+   "data": "2026-11-19",
+   "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo federal e de Transferências a Estados, Distrito Federal e Municípios, crédito suplementar no valor de R$ 39.002.919,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15551",
+   "data": "2026-11-19",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor do Superior Tribunal de Justiça, da Justiça Federal e da Justiça Militar da União, crédito suplementar no valor de R$ 11.785.853,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15552",
+   "data": "2026-11-19",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Fazenda, da Justiça e Segurança Pública, dos Transportes, da Cultura, da Integração e do Desenvolvimento Regional, e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 420.770.561,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15553",
+   "data": "2026-11-19",
+   "ementa": "Abre ao Orçamento de Investimento da União, em favor da Companhia das Docas do Estado da Bahia, crédito especial no valor de R$ 700.000,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15554",
+   "data": "2026-11-26",
+   "ementa": "Abre ao Orçamento da Seguridade Social da União, em favor das Justiças Federal e do Trabalho, crédito especial no valor de R$ 21.557.807,00, para os fins que especifica.",
+   "categoria": "ruido",
+   "motivo": "crédito orçamentário"
+  },
+  {
+   "numero": "15555",
+   "data": "2026-11-26",
+   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para adequar a obrigatoriedade à educação básica à forma disposta na Constituição Federal.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 8.069"
+  },
+  {
+   "numero": "15557",
+   "data": "2026-11-27",
+   "ementa": "Institui a campanha Setembro em Flor, destinada à conscientização sobre os tumores ginecológicos.",
+   "categoria": "ruido",
+   "motivo": "campanha de conscientização"
+  },
+  {
+   "numero": "15558",
+   "data": "2026-11-27",
+   "ementa": "Denomina Viaduto Severo Eulálio Filho o viaduto localizado na BR-343, na Ladeira do Uruguai, Zona Leste do Município de Teresina, Estado do Piauí.",
+   "categoria": "ruido",
+   "motivo": "denominação de bem público"
+  },
+  {
+   "numero": "15559",
+   "data": "2026-11-30",
+   "ementa": "Altera a Lei nº 14.826, de 20 de março de 2024, para incluir entre as ações destinadas à promoção da parentalidade positiva a realização de cursos, de campanhas e de palestras embasados em evidências científicas.",
+   "categoria": "mae_ausente",
+   "motivo": "altera norma fora do corpus: Lei 14.826"
+  },
+  {
+   "numero": "15560",
+   "data": "2026-11-30",
+   "ementa": "Institui o Dia Nacional da Herança Cultural dos Poloneses no Brasil.",
+   "categoria": "ruido",
+   "motivo": "data comemorativa"
+  },
+  {
+   "numero": "15561",
+   "data": "2026-11-30",
+   "ementa": "Institui o Dia Nacional da Parentalidade.",
+   "categoria": "ruido",
+   "motivo": "data comemorativa"
+  },
+  {
+   "numero": "15562",
+   "data": "2026-12-02",
+   "ementa": "Institui a Semana Nacional de Educação Cidadã.",
+   "categoria": "ruido",
+   "motivo": "data comemorativa"
+  },
+  {
+   "numero": "15564",
+   "data": "2026-12-03",
+   "ementa": "Institui o Dia Nacional da Música Instrumental Hermeto Pascoal.",
+   "categoria": "ruido",
+   "motivo": "data comemorativa"
+  },
+  {
+   "numero": "15565",
+   "data": "2026-12-03",
+   "ementa": "Altera o art. 67 da Lei nº 15.421, de 1º de junho de 2026, para dispor sobre o ajuste dos calendários escolares em razão da realização da Copa do Mundo Feminina da FIFA 2027, observadas as normas gerais de organização da educação básica.",
+   "categoria": "mae_ausente",
+   "motivo": "altera norma fora do corpus: Lei 15.421"
+  },
+  {
+   "numero": "15566",
+   "data": "2026-12-03",
+   "ementa": "Altera a Lei nº 11.265, de 3 de janeiro de 2006, para proibir a comercialização e a oferta de mamadeiras, bicos e chupetas que contenham bisfenol-A (4,4'-isopropilidenodifenol) em sua composição.",
+   "categoria": "mae_ausente",
+   "motivo": "altera norma fora do corpus: Lei 11.265"
   }
  ]
 }

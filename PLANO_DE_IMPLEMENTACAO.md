@@ -49,7 +49,8 @@
 > 958 / 48.314 após os lotes 16, 17, 19 e 20 (tratados, 2026-09-14); 969 /
 > 48.818 após o lote 21 (resoluções das Casas, 2026-09-15); 1.633 / 49.482
 > após o lote 22-A (súmulas do STF, 2026-09-15); 1.669 / 49.897 após o lote 24
-> (bug nº 12, reindexação do cache, 2026-10-19).
+> (bug nº 12, reindexação do cache, 2026-10-19); 1.673 / 49.947 após o lote
+> 25 (2026-12-04).
 
 ---
 
@@ -1336,6 +1337,18 @@ Planalto numa madrugada regride o índice sem ninguém perceber.
   só citação de outra lei (CTN na LCP 104, CDC na Lei 9.008, DL 9.760 na Lei
   9.636, Código Civil na Lei 10.931, Lei 5.070 na LGT...). Onde o derrubado era
   `__N`, o canônico ficou. `pipeline_version` 0.5.4, reindexação do cache.
+
+- [x] **25 — `descobrir-novas` 15.527→15.566** *(executado em 2026-12-04)*:
+  1.669 → **1.673 documentos**, **49.947 pontos**. O update do dia, antes,
+  reprocessou 41 normas alteradas no Planalto desde 19/10 (1.628 inalteradas,
+  nenhuma falha; 49.897 → 49.900 pontos). A varredura deu 4 incluídas
+  (Leis 15.527, 15.528, 15.556 e 15.563; 47 dispositivos, **0 suspeitos**),
+  4 cobertas, 29 ruído (22 créditos orçamentários) e 3 mães ausentes —
+  Lei 11.265/2006 (NBCAL, alterada pela 15.566), Lei 14.826/2024
+  (parentalidade positiva, pela 15.559) e Lei 15.421/2026 (Copa do Mundo
+  Feminina 2027, pela 15.565) —, que por decisão do usuário **ficaram fora**.
+  `--revalidar`: as 30 leis de `registro_novas.json` seguem no texto original
+  (nenhum `compilado.htm` novo). Carga por `reindexar_do_cache.py --novos`.
 
 ### 6. Operação
 

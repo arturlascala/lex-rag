@@ -81,13 +81,13 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 | Constituição e ADCT | 2 |
 | Códigos | 14 |
 | Leis Complementares | 235 |
-| Leis ordinárias e decretos-leis | 594 |
+| Leis ordinárias e decretos-leis | 598 |
 | Decretos | 84 |
 | Regimentos e resoluções de rito das Casas | 7 |
 | Resoluções do Senado (CF, art. 52) | 6 |
 | Súmulas Vinculantes do STF | 63 |
 | Súmulas do STF | 664 |
-| **Total** | **1669** |
+| **Total** | **1673** |
 
 <details>
 <summary><b>Constituição e ADCT</b> — 2</summary>
@@ -365,7 +365,7 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 </details>
 
 <details>
-<summary><b>Leis ordinárias e decretos-leis</b> — 594</summary>
+<summary><b>Leis ordinárias e decretos-leis</b> — 598</summary>
 
 | Norma | Apelido | Ementa |
 |---|---|---|
@@ -963,6 +963,10 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 | [Lei nº 15.521, de 24 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15521.htm) |  | Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de… |
 | [Lei nº 15.522, de 28 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15522.htm) |  | Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino no País; e altera as Leis nºs 14.193, de 6 de agosto de 2021, 14.597… |
 | [Lei nº 15.524, de 28 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15524.htm) |  | Dispõe sobre a Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência à Saúde prestada pela Iniciativa Privada; e altera a… |
+| [Lei nº 15.527, de 6 de novembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15527.htm) |  | Institui o Exame Nacional de Avaliação da Formação Médica; e altera as Leis nºs 12.871, de 22 de outubro de 2013, 3.268, de 30 de setembro… |
+| [Lei nº 15.528, de 11 de novembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15528.htm) |  | Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a… |
+| [Lei nº 15.556, de 27 de novembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15556.htm) |  | Autoriza a criação da campanha nacional permanente Recrutando Anjos, com o objetivo de promover medidas para a prevenção da Obstrução de… |
+| [Lei nº 15.563, de 2 de dezembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15563.htm) |  | Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de… |
 
 </details>
 
