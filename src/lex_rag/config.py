@@ -56,7 +56,9 @@ class Settings(BaseSettings):
     # 0.5.2: guarda de referência cobre "art. 1º desta Lei" (lote 15)
     # 0.5.3: anexo implícito depois do fecho ("Artigo N" sem cabeçalho ANEXO) e
     #        guarda de referência por extenso ("no Artigo 4") — lote 20
-    pipeline_version: str = "0.5.3"
+    # 0.5.4: guarda de aspas com espaços normalizados, aspa em sequência e aspa
+    #        colada ao "Art." (só antes do fecho) — Lei 12.715, lote 24
+    pipeline_version: str = "0.5.4"
 
     log_level: str = "INFO"
 

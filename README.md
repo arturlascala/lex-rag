@@ -81,13 +81,13 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 | Constituição e ADCT | 2 |
 | Códigos | 14 |
 | Leis Complementares | 235 |
-| Leis ordinárias e decretos-leis | 583 |
+| Leis ordinárias e decretos-leis | 594 |
 | Decretos | 84 |
 | Regimentos e resoluções de rito das Casas | 7 |
 | Resoluções do Senado (CF, art. 52) | 6 |
 | Súmulas Vinculantes do STF | 63 |
 | Súmulas do STF | 664 |
-| **Total** | **1658** |
+| **Total** | **1669** |
 
 <details>
 <summary><b>Constituição e ADCT</b> — 2</summary>
@@ -365,7 +365,7 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 </details>
 
 <details>
-<summary><b>Leis ordinárias e decretos-leis</b> — 583</summary>
+<summary><b>Leis ordinárias e decretos-leis</b> — 594</summary>
 
 | Norma | Apelido | Ementa |
 |---|---|---|
@@ -641,6 +641,7 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 | [Lei nº 10.742, de 6 de outubro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.742.htm) | CMED — regulação de medicamentos | Define normas de regulação para o setor farmacêutico e cria a Câmara de Regulação do Mercado de Medicamentos - CMED. |
 | [Lei nº 10.753, de 30 de outubro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.753compilada.htm) | Política Nacional do Livro | Institui a Política Nacional do Livro. |
 | [Lei nº 10.820, de 17 de dezembro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820compilado.htm) | Empréstimo consignado | Dispõe sobre a autorização para desconto de prestações em folha de pagamento. |
+| [Lei nº 10.823, de 19 de dezembro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.823.htm) | Subvenção ao Seguro Rural | Dispõe sobre a subvenção econômica ao prêmio do Seguro Rural e dá outras providências. |
 | [Lei nº 10.826, de 22 de dezembro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm) | Estatuto do Desarmamento | Dispõe sobre registro, posse e comercialização de armas de fogo e munição e sobre o Sistema Nacional de Armas (Sinarm). |
 | [Lei nº 10.831, de 23 de dezembro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.831.htm) | Agricultura orgânica | Dispõe sobre a agricultura orgânica. |
 | [Lei nº 10.833, de 29 de dezembro de 2003](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833compilado.htm) | Cofins não cumulativa | Altera a legislação tributária federal e dispõe sobre a não cumulatividade da Cofins. |
@@ -745,6 +746,7 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 | [Lei nº 12.708, de 17 de agosto de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12708.htm) | LDO 2013 | Dispõe sobre as diretrizes para a elaboração e execução da Lei Orçamentária de 2013 e dá outras providências. |
 | [Lei nº 12.711, de 29 de agosto de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12711.htm) | Cotas no ensino federal | Dispõe sobre o ingresso nas universidades federais e nas instituições federais de ensino técnico de nível médio. |
 | [Lei nº 12.712, de 30 de agosto de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12712.htm) | ABGF e fundos garantidores de infraestrutura | Autoriza a criação da Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. (ABGF) e dispõe sobre fundos garantidores de… |
+| [Lei nº 12.715, de 17 de setembro de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12715.htm) |  | Altera a alíquota das contribuições previdenciárias sobre a folha de salários devidas pelas empresas que especifica; institui o Programa de… |
 | [Lei nº 12.741, de 8 de dezembro de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12741.htm) | Transparência tributária ao consumidor | Dispõe sobre as medidas de esclarecimento ao consumidor, de que trata o § 5º do artigo 150 da Constituição Federal (informação dos tributos… |
 | [Lei nº 12.764, de 27 de dezembro de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm) | Proteção da pessoa com transtorno do espectro autista | Institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista. |
 | [Lei nº 12.772, de 28 de dezembro de 2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12772compilado.htm) | Plano de Carreiras do Magistério Federal | Dispõe sobre a estruturação do Plano de Carreiras e Cargos de Magistério Federal, sobre a Carreira do Magistério Superior, de que trata a… |
@@ -952,6 +954,15 @@ o link de cada norma é a sua URL canônica (a mesma que as ferramentas citam).
 | [Lei nº 15.503, de 14 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm) |  | Destina recursos para disponibilizar linhas de financiamento reembolsável a profissionais de transporte escolar, profissionais de… |
 | [Lei nº 15.505, de 15 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15505.htm) |  | Institui a Política Nacional de Conscientização e Orientação sobre a Linfangioleiomiomatose. |
 | [Lei nº 15.506, de 16 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15506.htm) |  | Institui a Política Nacional de Minerais Críticos e Estratégicos (PNMCE) e o Conselho Nacional para Industrialização de Minerais Críticos e… |
+| [Lei nº 15.508, de 21 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15508.htm) |  | Extingue a Floresta Nacional de Cristópolis, localizada no Estado da Bahia, criada pelo Decreto de 18 de maio de 2001. |
+| [Lei nº 15.512, de 22 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15512.htm) |  | Dispõe sobre princípios e diretrizes para a formulação e a implementação de políticas públicas para a efetivação, com absoluta prioridade… |
+| [Lei nº 15.516, de 22 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15516.htm) |  | Institui o Protocolo Intersetorial de Atendimento e Resposta Integrada em Situações de Violência, destinado a orientar a atuação das… |
+| [Lei nº 15.518, de 22 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15518.htm) |  | Institui o Programa Institucional de Bolsa de Iniciação à Docência (Pibid). |
+| [Lei nº 15.519, de 22 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15519.htm) |  | Dispõe sobre o exercício da atividade de psicopedagogia. |
+| [Lei nº 15.520, de 24 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15520.htm) |  | Cria a Universidade Federal da Fronteira Norte. |
+| [Lei nº 15.521, de 24 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15521.htm) |  | Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de… |
+| [Lei nº 15.522, de 28 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15522.htm) |  | Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino no País; e altera as Leis nºs 14.193, de 6 de agosto de 2021, 14.597… |
+| [Lei nº 15.524, de 28 de setembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15524.htm) |  | Dispõe sobre a Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência à Saúde prestada pela Iniciativa Privada; e altera a… |
 
 </details>
 

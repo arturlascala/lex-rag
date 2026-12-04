@@ -1,8 +1,8 @@
 {
  "lei": {
-  "varrido_ate": 15506,
+  "varrido_ate": 15526,
   "ano": 2026,
-  "em": "2026-09-21"
+  "em": "2026-10-19"
  },
  "normas": [
   {
@@ -347,6 +347,83 @@
    "ementa": "Altera a Lei nº 11.196, de 21 de novembro de 2005, para instituir o Regime Especial de Tributação para Serviços de Datacenter (Redata), e a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente).",
    "categoria": "mae_ausente",
    "motivo": "altera norma fora do corpus: Lei 15.211"
+  },
+  {
+   "numero": "15507",
+   "data": "2026-09-21",
+   "ementa": "Denomina Ponte Heitor Miranda dos Santos o trecho brasileiro da ponte sobre o Rio Paraguai na divisa entre a República Federativa do Brasil e a República do Paraguai.",
+   "categoria": "ruido",
+   "motivo": "denominação de bem público"
+  },
+  {
+   "numero": "15509",
+   "data": "2026-09-21",
+   "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre o prazo prescricional da ação para aplicação de sanções administrativas aos notários e registradores.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 8.935"
+  },
+  {
+   "numero": "15510",
+   "data": "2026-09-21",
+   "ementa": "Institui a Semana Nacional da Empresa Júnior.",
+   "categoria": "ruido",
+   "motivo": "data comemorativa"
+  },
+  {
+   "numero": "15511",
+   "data": "2026-09-21",
+   "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia), para modificar a nomenclatura do Secretário-Geral Adjunto, bem como a composição da Diretoria do Conselho Federal da Ordem dos Advogados do Brasil, e facultar aos Conselhos Seccionais a criação de diretorias regimentais temporárias.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 8.906"
+  },
+  {
+   "numero": "15513",
+   "data": "2026-09-22",
+   "ementa": "Altera a Lei nº 12.715, de 17 de setembro de 2012, para prorrogar a faculdade de dedução do imposto sobre a renda dos valores correspondentes a doações e patrocínios destinados ao Programa Nacional de Apoio à Atenção Oncológica (Pronon) e ao Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD).",
+   "categoria": "mae_ausente",
+   "motivo": "altera norma fora do corpus: Lei 12.715"
+  },
+  {
+   "numero": "15514",
+   "data": "2026-09-22",
+   "ementa": "Confere o título de Capital Nacional do Basquete ao Município de Franca, no Estado de São Paulo.",
+   "categoria": "ruido",
+   "motivo": "título honorífico"
+  },
+  {
+   "numero": "15515",
+   "data": "2026-09-22",
+   "ementa": "Confere o título de Capital Nacional do Pé de Moleque ao Município de Piranguinho, no Estado de Minas Gerais.",
+   "categoria": "ruido",
+   "motivo": "título honorífico"
+  },
+  {
+   "numero": "15517",
+   "data": "2026-09-22",
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal) e a Lei nº 8.176, de 8 de fevereiro de 1991, para dispor sobre os crimes de furto e roubo de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, bem como para tipificar novos crimes contra a ordem econômica.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: DL 2.848, Lei 8.176"
+  },
+  {
+   "numero": "15523",
+   "data": "2026-09-28",
+   "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para definir percentual de arrecadação da loteria de prognósticos numéricos a ser destinado ao Comitê Brasileiro de Clubes (CBC).",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 13.756"
+  },
+  {
+   "numero": "15525",
+   "data": "2026-09-28",
+   "ementa": "Altera a Lei nº 7.689, de 15 de dezembro de 1988, a Lei nº 9.249, de 26 de dezembro de 1995, e a Lei nº 9.430, de 27 de dezembro de 1996, para fixar a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais e para afastar a incidência do adicional do Imposto sobre a Renda da Pessoa Jurídica (IRPJ) sobre essas sociedades, e dispõe sobre a compensação de prejuízos fiscais e de bases de cálculo negativas da CSLL por elas apurados.",
+   "categoria": "coberta",
+   "motivo": "altera só normas do corpus: Lei 7.689, Lei 9.249, Lei 9.430"
+  },
+  {
+   "numero": "15526",
+   "data": "2026-09-29",
+   "ementa": "Altera a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 10.823, de 19 de dezembro de 2003, e a Lei Complementar nº 137, de 26 de agosto de 2010, para aperfeiçoar o marco legal do seguro rural.",
+   "categoria": "mae_ausente",
+   "motivo": "altera norma fora do corpus: Lei 10.823"
   }
  ]
 }

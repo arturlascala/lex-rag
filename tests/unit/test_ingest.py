@@ -262,6 +262,33 @@ def test_artigo_citado_em_bloco_alterador_nao_entra_no_corpus():
     assert {d.path for d in fecha} == {"art_78", "art_79"}
 
 
+def test_aspa_ascii_com_indentacao_em_sequencia_e_colada_ao_art():
+    # Lei 12.715 (lote 24): a indentação do HTML-fonte empurrava o ":" para fora
+    # da janela; artigos citados em sequência abrem com aspa logo depois da aspa
+    # de fechamento; e a aspa vem colada ao "Art." dentro do link.
+    html = (
+        "<p>Art. 57. A Lei nº 11.484 passa a vigorar com as seguintes alterações:\n"
+        "     \n       \"\n        \n        <a>Art. 2º</a> É beneficiária do Padis.\" "
+        "\"\n        <a>Art. 5º</a> Os projetos.\" (NR)</p>"
+        "<p>Art. 58. A Lei nº 9.430 passa a vigorar assim: (Revogado) Vigência "
+        "<a>\"Art. 28.</a> Aplicam-se à apuração.\" (NR)</p>"
+        "<p>Art. 59. Esta Lei entra em vigor na data de sua publicação.</p>"
+        "<p>Brasília, 17 de setembro de 2012; 191º da Independência e 124º da República.</p>"
+    )
+    assert [d.path for d in parse_dispositivos(html)] == ["art_57", "art_58", "art_59"]
+
+    # Depois do fecho, a promulgação das "partes vetadas e mantidas" cita entre
+    # aspas os artigos da PRÓPRIA lei (CBT, Lei 4.320): esses ficam.
+    vetadas = parse_dispositivos(
+        "<p>Art. 76. (VETADO)</p>"
+        "<p>Brasília, 27 de agosto de 1962; 141º da Independência e 74º da República.</p>"
+        "<p>Partes vetadas e mantidas pelo Congresso Nacional. Faço saber que o "
+        "Congresso Nacional manteve e eu promulgo os seguintes dispositivos da Lei nº "
+        "4.117. \"Art. 77. A declaração da perempção.\"</p>"
+    )
+    assert "art_77" in {d.path for d in vetadas}
+
+
 def test_lexml_extrair_urns():
     from lex_rag.ingest.lexml_sru import extrair_urns
 

@@ -627,6 +627,31 @@ REGISTRO_CURADO: dict[str, NormaMeta] = {
         ementa="Cria mecanismos para coibir a violência doméstica e familiar contra a mulher.",
         url_canonica="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
     ),
+    # Mães ausentes apontadas pelo descobrir-novas (Leis 15.513 e 15.526/2026).
+    "lei_12715_2012": NormaMeta(
+        slug="lei_12715_2012",
+        urn_lex="urn:lex:br:federal:lei:2012-09-17;12715",
+        tipo="lei",
+        numero="12715",
+        data=date(2012, 9, 17),
+        epigrafe="Lei nº 12.715, de 17 de setembro de 2012",
+        ementa="Altera a alíquota das contribuições previdenciárias sobre a folha de salários "
+               "devidas pelas empresas que especifica; institui o Programa de Incentivo à "
+               "Inovação Tecnológica e Adensamento da Cadeia Produtiva de Veículos Automotores "
+               "e dá outras providências.",
+        url_canonica="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12715.htm",
+    ),
+    "segurorural_10823_2003": NormaMeta(
+        slug="segurorural_10823_2003",
+        urn_lex="urn:lex:br:federal:lei:2003-12-19;10823",
+        tipo="lei",
+        numero="10823",
+        data=date(2003, 12, 19),
+        epigrafe="Lei nº 10.823, de 19 de dezembro de 2003 (Subvenção ao Seguro Rural)",
+        ementa="Dispõe sobre a subvenção econômica ao prêmio do Seguro Rural e dá outras "
+               "providências.",
+        url_canonica="https://www.planalto.gov.br/ccivil_03/leis/2003/l10.823.htm",
+    ),
 }
 
 REGISTRO_LCP_PATH = Path(__file__).with_name("registro_lcp.json")

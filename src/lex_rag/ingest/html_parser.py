@@ -92,7 +92,18 @@ def _e_placeholder(texto: str) -> bool:
 # fechamento ("...das obrigações.” Art. 92.") vem artigo de verdade, e derrubá-lo
 # perderia texto vigente. A aspa ASCII é ambígua (serve para abrir e fechar), daí
 # exigir dela o ":" ou o ")" do "(NR)" que antecede toda abertura de citação.
+# A janela é lida com os espaços normalizados (ver ``_antes``): na Lei 12.715
+# (lote 24) a indentação do HTML-fonte enchia os 30 caracteres e empurrava o ":"
+# para fora.
 _ASPA_ABRE = re.compile(r"(?:[“«]|[:)]\s*\")\s*$")
+
+# Duas aberturas a mais, também da Lei 12.715: a aspa logo depois de outra aspa
+# (artigos citados em sequência, ``..." "Art. 20-B.``) e a aspa colada ao "Art."
+# (``<a>"Art. 28.</a>``, depois de anotação como "Vigência"). Valem só **antes do
+# fecho**: depois dele, a promulgação das "Partes vetadas ... e mantidas pelo
+# Congresso Nacional" (CBT, Lei 4.320) cita entre aspas, nessa mesma forma, os
+# artigos da PRÓPRIA lei — e é de lá que saem os arts. 74 a 77 do CBT.
+_ASPA_ABRE_NO_CORPO = re.compile(r"(?:\"\s*\"\s*|\s\")$")
 
 # Marcador que é **referência** a artigo, não abertura de dispositivo. O que
 # denuncia é o que vem logo DEPOIS do número: um caput começa com o texto da
@@ -354,8 +365,18 @@ def parse_dispositivos(html: str) -> list[Dispositivo]:
     soup = BeautifulSoup(html, "html.parser")
     text, struck_spans = _flatten(soup)
 
+    fecho = _FECHO.search(text)
+    fim_corpo = fecho.start() if fecho else len(text)
+
+    def _antes(pos: int) -> str:
+        # Os 30 caracteres antes do marcador, com os espaços colapsados.
+        return re.sub(r"\s+", " ", text[max(0, pos - 120):pos])[-30:]
+
     def _e_citacao_ou_referencia(m: re.Match) -> bool:
-        if _ASPA_ABRE.search(text[max(0, m.start() - 30):m.start()]):
+        antes = _antes(m.start())
+        if _ASPA_ABRE.search(antes) or (
+            m.start() < fim_corpo and _ASPA_ABRE_NO_CORPO.search(antes)
+        ):
             return True  # artigo de outra lei, citado dentro de um dispositivo alterador
         # referência a artigo dentro de citação, não abertura de dispositivo
         return bool(_REFERENCIA.match(text[m.end():m.end() + 20]))
@@ -372,11 +393,10 @@ def parse_dispositivos(html: str) -> list[Dispositivo]:
     # anexos da LCP 123 no corpo, com linha de pontos e sem aspa por perto).
     # Página sem fecho (regimento, texto recortado) aceita anexo em qualquer
     # posição.
-    fecho = _FECHO.search(text)
     inicio_anexos = fecho.end() if fecho else 0
     ultimo_anexo: int | None = None
     for m in _ANEXO_MARK.finditer(text, inicio_anexos):
-        if _ASPA_ABRE.search(text[max(0, m.start() - 30):m.start()]):
+        if _ASPA_ABRE.search(_antes(m.start())):
             continue  # anexo de outra lei, reproduzido em dispositivo alterador
         if _REF_ANEXO.search(text[max(0, m.start() - 12):m.start()]):
             continue  # "no ANEXO XV": referência, não cabeçalho

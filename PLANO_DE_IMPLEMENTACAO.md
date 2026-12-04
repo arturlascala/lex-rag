@@ -48,7 +48,8 @@
 > cache, 2026-09-14); 856 / 44.631 após os lotes 13-15 (bug nº 11, 2026-09-14);
 > 958 / 48.314 após os lotes 16, 17, 19 e 20 (tratados, 2026-09-14); 969 /
 > 48.818 após o lote 21 (resoluções das Casas, 2026-09-15); 1.633 / 49.482
-> após o lote 22-A (súmulas do STF, 2026-09-15).
+> após o lote 22-A (súmulas do STF, 2026-09-15); 1.669 / 49.897 após o lote 24
+> (bug nº 12, reindexação do cache, 2026-10-19).
 
 ---
 
@@ -1308,6 +1309,33 @@ Planalto numa madrugada regride o índice sem ninguém perceber.
 - **Verificação por tools:** "apreensão de mercadorias como meio coercitivo"
   traz a Súmula 323 em 1º, antes do RIPI; a Súmula 4 (cancelada) só aparece
   com `somente_vigente=false`, marcada.
+
+- [x] **24 — `descobrir-novas` 15.507→15.526 e duas mães ausentes**
+  *(executado em 2026-10-19)*: 1.658 → **1.669 documentos**, **49.897
+  pontos** depois da reindexação do cache (o update do dia, antes, reprocessou
+  36 normas alteradas no Planalto, 4.439 dispositivos). A varredura deu
+  9 incluídas (106 dispositivos, 0 suspeitos), 5 cobertas, 4 ruído e 2 mães
+  ausentes, promovidas à lista curada: a **Lei 12.715/2012** (alterada pela
+  15.513) e a **Lei 10.823/2003**, subvenção ao seguro rural (alterada pela
+  15.526).
+- **🐛 Bug nº 12, achado na verificação da Lei 12.715: artigo citado entre
+  aspas ASCII escapava do guarda do bug nº 6.** Dez paths `__N` na 12.715 eram
+  artigos de outras leis (Padis da Lei 11.484, Repes e Recap da Lei 11.196,
+  debêntures da Lei 12.431) servidos como dela. Três formas escapavam:
+  (1) a indentação do HTML-fonte enche os 30 caracteres da janela e empurra o
+  `:` para fora — a janela passou a ser lida com os espaços colapsados;
+  (2) artigos citados em sequência, `..." "Art. 20-B.` — a aspa logo depois de
+  outra aspa é abertura; (3) a aspa colada ao `Art.` dentro do link,
+  `<a>"Art. 28.</a>`, depois de anotação como "Vigência". As formas (2) e (3)
+  valem **só antes do fecho**: a primeira versão do fix derrubava os arts. 74
+  a 77 do CBT, que vêm da promulgação das "Partes vetadas ... e mantidas pelo
+  Congresso Nacional" depois do fecho — artigos da **própria** lei, citados
+  entre aspas na mesma forma (o mesmo na Lei 4.320 e na Lei 14.701).
+  **Medição no cache (942 normas):** 49.298 → 49.170 dispositivos, paths
+  `__N` 481 → 421, **36 normas mudam**, e a inspeção marcador a marcador mostrou
+  só citação de outra lei (CTN na LCP 104, CDC na Lei 9.008, DL 9.760 na Lei
+  9.636, Código Civil na Lei 10.931, Lei 5.070 na LGT...). Onde o derrubado era
+  `__N`, o canônico ficou. `pipeline_version` 0.5.4, reindexação do cache.
 
 ### 6. Operação
 
